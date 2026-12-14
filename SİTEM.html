@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Benim Sitem</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #eef1f7;
+      color: #222;
+    }
+
+    nav {
+      background-color: #14213d;
+      text-align: center;
+      padding: 14px;
+    }
+    nav a {
+      color: white;
+      margin: 0 14px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    nav a:hover { color: #ffc93c; }
+
+    .anasayfa-btn {
+      background-color: #ffc93c;
+      color: #14213d;
+      border: none;
+      padding: 10px 18px;
+      font-size: 15px;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 15px;
+    }
+    .anasayfa-btn:hover {
+      background-color: #ffb700;
+    }
+
+    .ust {
+      background-color: #2b4eff;
+      color: white;
+      text-align: center;
+      padding: 50px 20px 70px 20px;
+    }
+    .ust img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 5px solid white;
+      object-fit: cover;
+    }
+    .ust h1 {
+      margin: 15px 0 5px 0;
+      font-size: 36px;
+    }
+    .menu {
+      max-width: 800px;
+      margin: -35px auto 0 auto;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      padding: 0 15px;
+    }
+    .menu a {
+      background-color: #ffc93c;
+      color: #14213d;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+      padding: 18px 30px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .menu a:hover { background-color: #ffb700; }
+    .bilgiler {
+      max-width: 800px;
+      margin: 30px auto;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      padding: 0 15px;
+    }
+    .bilgiler div {
+      flex: 1;
+      min-width: 200px;
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .kutu {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 25px;
+      background-color: white;
+      border-radius: 10px;
+    }
+    .proje {
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+    }
+    .proje img {
+      width: 220px;
+      margin: 5px;
+      border-radius: 6px;
+    }
+
+    .mesajkutu {
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 25px;
+      background-color: white;
+      border-radius: 10px;
+    }
+    .mesajkutu input, .mesajkutu textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0 15px 0;
+      box-sizing: border-box;
+    }
+    .mesajkutu button {
+      background-color: #2b4eff;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sayfa" id="anasayfa">
+    <div class="ust">
+      <img src="ben.jpg" alt="Profil fotoğrafım">
+      <h1>Soner Torun</h1>
+      <p>11. sınıf Bilişim Teknolojileri öğrencisi</p>
+      <p>Hoş geldin! Burası benim kişisel web sitem.</p>
+    </div>
+
+    <div class="menu">
+      <a onclick="git('hakkimda')">Hakkımda</a>
+      <a onclick="git('yaptiklarim')">Yaptıklarım</a>
+      <a onclick="git('iletisim')">İletişim</a>
+    </div>
+
+    <div class="bilgiler">
+      <div>
+        <h3>Okulum</h3>
+        <p>Kıraç Borsa İstanbul Mesleki Ve Teknik Anadolu Meslek Lisesi</p>
+      </div>
+      <div>
+        <h3>Bölümüm</h3>
+        <p>Bilişim Teknolojileri</p>
+      </div>
+      <div>
+        <h3>İlgi alanım</h3>
+        <p>Web tasarım ve bilgisayarlar</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sayfa" id="hakkimda">
+    <nav>
+      <a onclick="git('anasayfa')">Ana Sayfa</a>
+      <a onclick="git('hakkimda')">Hakkımda</a>
+      <a onclick="git('yaptiklarim')">Yaptıklarım</a>
+      <a onclick="git('iletisim')">İletişim</a>
+    </nav>
+
+    <div class="kutu">
+      <button type="button" class="anasayfa-btn" onclick="git('anasayfa')">Ana Sayfa</button>
+      <h1>Hakkımda</h1>
+      <p>Merhaba! Ben Soner. Kıraç Borsa İstanbul Mesleki Ve Teknik Anadolu Meslek Lisesi Bilişim Teknolojileri bölümünde 11. sınıfa gidiyorum.</p>
+      <p>Web sitesi yapmayı, bilgisayarları ve yazılımı çok seviyorum. Şu an HTML ve CSS öğreniyorum.</p>
+
+      <h3>Bildiklerim</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Bilgisayar kurulumu ve bakımı</li>
+        <li>Ağ temelleri</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sayfa" id="yaptiklarim">
+    <nav>
+      <a onclick="git('anasayfa')">Ana Sayfa</a>
+      <a onclick="git('hakkimda')">Hakkımda</a>
+      <a onclick="git('yaptiklarim')">Yaptıklarım</a>
+      <a onclick="git('iletisim')">İletişim</a>
+    </nav>
+
+    <div class="kutu">
+      <button type="button" class="anasayfa-btn" onclick="git('anasayfa')">Ana Sayfa</button>
+      <h1>Yaptıklarım</h1>
+
+      <div class="proje">
+        <h2>Proje 1: Kişisel Site</h2>
+        <p>Kendim için yaptığım web sayfası.</p>
+        <img src="proje1-1.jpg" alt="Proje 1 fotoğraf 1">
+      </div>
+
+      <div class="proje">
+        <h2>Proje 2: Etkinlik Yönetim Sistemi</h2>
+        <p>Bir etkinlikte firma ve müşteri işlemlerini gözden geçirip gelir gider hesaplamak.</p>
+        <img src="proje2-1.jpg" alt="Proje 2 fotoğraf 1">
+      </div>
+    </div>
+  </div>
+
+  <div class="sayfa" id="iletisim">
+    <nav>
+      <a onclick="git('anasayfa')">Ana Sayfa</a>
+      <a onclick="git('hakkimda')">Hakkımda</a>
+      <a onclick="git('yaptiklarim')">Yaptıklarım</a>
+      <a onclick="git('iletisim')">İletişim</a>
+    </nav>
+
+    <div class="mesajkutu">
+      <button type="button" class="anasayfa-btn" onclick="git('anasayfa')">Ana Sayfa</button>
+      <h2>Bana mesaj yaz</h2>
+
+      <form action="https://formspree.io/f/mzegzjpl" method="POST">
+        <label for="ad">Adın:</label>
+        <input type="text" id="ad" name="ad" required>
+
+        <label for="eposta">E-postan:</label>
+        <input type="email" id="eposta" name="email" required>
+
+        <label for="mesaj">Mesajın:</label>
+        <textarea id="mesaj" name="mesaj" rows="6" required></textarea>
+
+        <button type="submit">Gönder</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function git(sayfaAdi) {
+      var sayfalar = document.getElementsByClassName('sayfa');
+      for (var i = 0; i < sayfalar.length; i++) {
+        sayfalar[i].style.display = 'none';
+      }
+      document.getElementById(sayfaAdi).style.display = 'block';
+      window.scrollTo(0, 0);
+    }
+    git('anasayfa');
+  </script>
+
+</body>
+</html>
